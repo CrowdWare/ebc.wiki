@@ -2,25 +2,25 @@ Willkommen zu der Dokumentation für den Ebook Creator
 
 Mit dem Ebook Creator kannst Du auf einfach Weise Ebooks erstellen und auf Amazon veröffentlichen.
 
-## Installation
+### Installation
 
-## Starten der Anwendung
+### Starten der Anwendung
 
-## Neue Buch anfangen
+### Neue Buch anfangen
 
-## Formatierung
+### Formatierung
 
-## Titelbild 
+### Titelbild 
 
-## Inhaltsverzeichnis
+### Inhaltsverzeichnis
 
-## EPUB erstellen
+### EPUB erstellen
 
-## PDF erstellen
+### PDF erstellen
 
-## Auf Amazon Kindle veröffentlichen
+### Auf Amazon Kindle veröffentlichen
 
-## Kleiner Werbetrick
+### Kleiner Werbetrick
 Möchtest mit Deinem Buch in einer Bestsellerliste erscheinen ?
 
 
