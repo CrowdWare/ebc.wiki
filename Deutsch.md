@@ -14,7 +14,7 @@ Du kannst die Installation auch im Terminal mit nachfolgendem Befehl starten:
 ### Starten der Anwendung
 Du findest das Icon für die Anwendung, indem Du auf *Anwendungen anzeigen* klickst (Normal links unten auf dem Desktop, 9 Punkte-Button).  
 
-### Neue Buch anfangen
+### Neues Buch anfangen
 
 ### Formatierung
 
